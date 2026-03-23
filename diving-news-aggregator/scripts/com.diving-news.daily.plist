@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.diving-news.daily</string>
+    
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/wulingwei/.claude/skills/diving-news-aggregator/scripts/schedule_daily_push.sh</string>
+        <string>run</string>
+    </array>
+    
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>8</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    
+    <key>StandardErrorPath</key>
+    <string>/Users/wulingwei/.claude/skills/diving-news-aggregator/reports/diving-news.err</string>
+    
+    <key>StandardOutPath</key>
+    <string>/Users/wulingwei/.claude/skills/diving-news-aggregator/reports/diving-news.out</string>
+    
+    <key>WorkingDirectory</key>
+    <string>/Users/wulingwei/.claude/skills/diving-news-aggregator</string>
+    
+    <key>RunAtLoad</key>
+    <false/>
+    
+    <key>KeepAlive</key>
+    <false/>
+    
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>NVIDIA_API_KEY</key>
+        <string>YOUR_NVIDIA_API_KEY_HERE</string>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+</dict>
+</plist>

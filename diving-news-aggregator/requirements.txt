@@ -1,0 +1,35 @@
+# 潜水新闻聚合器依赖包
+
+# HTTP 请求
+requests>=2.31.0
+
+# HTML 解析
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# RSS 解析
+feedparser>=6.0.0
+
+# JSON 处理（内置，无需安装）
+# datetime（内置）
+
+# 报告生成（可选）
+markdown2>=2.4.0
+
+# 并发处理（内置）
+# concurrent.futures
+
+# 命令行解析（内置）
+# argparse
+
+# 系统通知（macOS内置）
+# osascript
+
+# JSON 处理工具
+jq>=1.6
+
+# 开发和测试依赖（可选）
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=23.0.0
+# flake8>=6.0.0

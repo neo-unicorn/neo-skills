@@ -1,0 +1,15 @@
+{
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "sender_email": "your_email@gmail.com",
+  "sender_password": "your_app_password",
+  "recipient_emails": [
+    "recipient1@example.com",
+    "recipient2@example.com"
+  ],
+  "notes": [
+    "Gmail需要使用应用专用密码，不是登录密码",
+    "在Google账户设置中生成应用专用密码",
+    "recipient_emails支持多个收件人"
+  ]
+}

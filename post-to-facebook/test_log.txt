@@ -1,0 +1,120 @@
+2026-03-16 11:23:02 ▶ 开始执行
+2026-03-16 11:23:03 📤 发布到 Facebook 群组...
+[1;33m📅 今日: 2026-03-16[0m
+[1;33m📝 文案预览:[0m
+Street food = hindi malinis? Nakaraan na 'yan. 🙅
+Central kitchen. Same quality. Every box.
+Ngayon ginawa. Ngayon ibinebenta.
+7 pieces. 99PHP. Restaurant quality. Street food price.
+...
+[1;33m🖼  图片: img_facebook_1x1.png（加盟推广）[0m
+[1;33m▶ 打开群组页面...[0m
+已打开: https://www.facebook.com/groups/1386502442841178
+标题: www.facebook.com
+Tab ID: 987310239
+
+[1;33m▶ 点击发帖框...[0m
+[1;33m⚠️  未找到发帖按钮，尝试继续（可能已展开）[0m
+[0;31m❌ 输入框未找到，等待后重试...[0m
+[0;31m❌ 输入框未找到，放弃[0m
+2026-03-16 11:27:59 ❌ 发帖失败，查看日志: /Users/wulingwei/neo的商业/skills/post-to-facebook/test_log.txt
+---
+2026-03-16 15:20:04 ▶ 开始执行
+2026-03-16 15:20:05 📤 发布到 Facebook 群组...
+[1;33m📅 今日: 2026-03-16[0m
+[1;33m📝 文案预览:[0m
+Street food = hindi malinis? Nakaraan na 'yan. 🙅
+Central kitchen. Same quality. Every box.
+Ngayon ginawa. Ngayon ibinebenta.
+7 pieces. 99PHP. Restaurant quality. Street food price.
+...
+[1;33m🖼  图片: img_facebook_1x1.png（加盟推广）[0m
+[1;33m▶ 打开群组页面...[0m
+已打开: https://www.facebook.com/groups/1386502442841178
+标题: (14) New Rainbow Sushi Family - Parañaque | Facebook
+Tab ID: 987310289
+
+[1;33m▶ 点击发帖框...[0m
+[1;33m⚠️  未找到发帖按钮，尝试继续（可能已展开）[0m
+[0;31m❌ 输入框未找到，等待后重试...[0m
+[1;33m▶ 输入框 ref=55[0m
+[1;33m▶ 上传图片: img_facebook_1x1.png...[0m
+[1;33m⚠️  照片按钮未找到，跳过图片[0m
+[1;33m▶ 输入文案...[0m
+已输入: textbox "为 Gemini 输入提示"
+内容: "Street food = hindi malinis? Nakaraan na 'yan. 🙅
+Central kitchen. Same quality. Every box.
+Ngayon ginawa. Ngayon ibinebenta.
+7 pieces. 99PHP. Restaurant quality. Street food price.
+Order na. 📲 @niji_no_sushi
+#虹の寿司 #FreshToday #CentralKitchen #SushiManila #99PHP #QualityFood"
+[1;33m▶ 点击发布...[0m
+[0;31m❌ 发布按钮未找到[0m
+2026-03-16 15:20:20 ❌ 发帖失败，查看日志: /Users/wulingwei/neo的商业/skills/post-to-facebook/test_log.txt
+---
+2026-03-17 11:24:03 ▶ 开始执行
+2026-03-17 11:24:03 📤 发布到 Facebook 群组...
+[1;33m📅 今日: 2026-03-17[0m
+[1;33m📝 文案预览:[0m
+Sa tingin mo, mahal = sariwa? Hindi palagi. 🤔
+Kami, 99PHP.
+Ginawa ngayon. Ibinebenta ngayon. Hanggang maubos.
+Mag-order isa-isa? 175PHP ang katumbas.
+...
+[1;33m🖼  图片: img_facebook_1x1.png（加盟推广）[0m
+[1;33m▶ 打开群组页面...[0m
+已打开: https://www.facebook.com/groups/1386502442841178
+标题: www.facebook.com
+Tab ID: 987310536
+
+[1;33m▶ 点击发帖框...[0m
+[1;33m⚠️  未找到发帖按钮，尝试继续（可能已展开）[0m
+[0;31m❌ 输入框未找到，等待后重试...[0m
+[0;31m❌ 输入框未找到，放弃[0m
+2026-03-17 11:26:45 ❌ 发帖失败，查看日志: /Users/wulingwei/neo的商业/skills/post-to-facebook/test_log.txt
+---
+2026-03-17 15:20:00 ▶ 开始执行
+2026-03-17 15:20:00 📤 发布到 Facebook 群组...
+[1;33m📅 今日: 2026-03-17[0m
+[1;33m📝 文案预览:[0m
+Sa tingin mo, mahal = sariwa? Hindi palagi. 🤔
+Kami, 99PHP.
+Ginawa ngayon. Ibinebenta ngayon. Hanggang maubos.
+Mag-order isa-isa? 175PHP ang katumbas.
+...
+[1;33m🖼  图片: img_facebook_1x1.png（加盟推广）[0m
+[1;33m▶ 打开群组页面...[0m
+已打开: https://www.facebook.com/groups/1386502442841178
+标题: (19) New Rainbow Sushi Family - Parañaque | Facebook
+Tab ID: 987310619
+
+[1;33m▶ 点击发帖框...[0m
+已点击: button "写点什么..."
+[1;33m▶ 输入框 ref=15[0m
+[1;33m▶ 上传图片: img_facebook_1x1.png...[0m
+已点击: button "照片/视频"
+349:395: execution error: System Events got an error: osascript is not allowed to send keystrokes. (1002)
+2026-03-17 15:21:00 ❌ 发帖失败，查看日志: /Users/wulingwei/neo的商业/skills/post-to-facebook/test_log.txt
+---
+2026-03-18 11:20:02 ▶ 开始执行
+2026-03-18 11:20:02 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-18 15:20:04 ▶ 开始执行
+2026-03-18 15:20:04 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-19 11:20:05 ▶ 开始执行
+2026-03-19 11:20:05 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-19 15:20:05 ▶ 开始执行
+2026-03-19 15:20:05 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-20 11:32:31 ▶ 开始执行
+2026-03-20 11:32:31 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-20 15:20:03 ▶ 开始执行
+2026-03-20 15:20:03 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-21 11:30:54 ▶ 开始执行
+2026-03-21 11:30:55 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-21 15:20:04 ▶ 开始执行
+2026-03-21 15:20:04 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-22 11:28:19 ▶ 开始执行
+2026-03-22 11:28:19 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-22 15:20:04 ▶ 开始执行
+2026-03-22 15:20:04 ✅ 测试期结束（2026-03-17），跳过执行
+2026-03-23 11:20:00 ▶ 开始执行
+2026-03-23 11:20:00 ✅ 测试期结束（2026-03-17），跳过执行

@@ -1,0 +1,77 @@
+{
+    "chapter_num": 3,
+    "chapter_title": "从0到1：普通人最容易上手的AI副业方法",
+    "main_theme": "提供可复制的AI副业启动路径，降低新手门槛",
+    "paragraphs": [
+        {
+            "paragraph_num": 1,
+            "content": "大部分人做AI副业失败，不是因为不够努力，而是从一开始就走错了方向。他们花3个月学了20个AI工具，却不知道用这些工具解决什么问题。这就像你有了一把瑞士军刀，但不知道自己要修什么。",
+            "viral_hooks": [
+                "走错方向",
+                "瑞士军刀困境"
+            ],
+            "golden_sentence": "",
+            "mini_score": {
+                "attraction": 8,
+                "resonance": 9,
+                "info_density": 6,
+                "storytelling": 7,
+                "call_to_action": 4
+            }
+        },
+        {
+            "paragraph_num": 2,
+            "content": "我研究了100个AI副业成功案例，发现了一个共同的启动公式：工具 × 场景 × 流量 = 收入。工具是你的武器，场景是你的战场，流量是你的客户。三者缺一不可。比如ChatGPT（工具）× 小红书文案优化（场景）× 宝妈群体（流量）= 月入5000+的文案优化服务。",
+            "viral_hooks": [
+                "启动公式",
+                "工具×场景×流量"
+            ],
+            "golden_sentence": "副业的第一步，不是学工具，而是找到你的价值锚点",
+            "mini_score": {
+                "attraction": 7,
+                "resonance": 7,
+                "info_density": 9,
+                "storytelling": 6,
+                "call_to_action": 6
+            }
+        },
+        {
+            "paragraph_num": 3,
+            "content": "具体怎么做？第一步，列出你擅长的3个领域（不需要多专业，比同龄人强20%就够了）。第二步，找出这3个领域里最常见的痛点。第三步，用AI工具解决这些痛点。举个例子，你擅长做PPT，痛点是大家做PPT太慢，那就用Gamma AI快速生成PPT框架，然后提供定制化修改服务。第一个月赚到1000块，比学100个工具更重要。",
+            "viral_hooks": [
+                "三步启动法",
+                "擅长领域+痛点+AI工具"
+            ],
+            "golden_sentence": "",
+            "mini_score": {
+                "attraction": 6,
+                "resonance": 8,
+                "info_density": 9,
+                "storytelling": 7,
+                "call_to_action": 8
+            }
+        },
+        {
+            "paragraph_num": 4,
+            "content": "很多人会问，我什么都不擅长怎么办？那就从需求端倒推。去小红书、知乎搜'AI副业'，看高赞回答下面的评论，那些评论里藏着真实的需求。你会发现，大家并不需要你懂多少AI技术，他们需要的是'帮我用AI解决这个具体问题'。这就是你的机会。",
+            "viral_hooks": [
+                "需求倒推法",
+                "评论里的商机"
+            ],
+            "golden_sentence": "用户要的不是AI技术，而是用AI解决问题的结果",
+            "mini_score": {
+                "attraction": 7,
+                "resonance": 8,
+                "info_density": 8,
+                "storytelling": 6,
+                "call_to_action": 7
+            }
+        }
+    ],
+    "chapter_summary": "AI副业启动公式：工具 × 场景 × 流量 = 收入。从你擅长的领域+痛点+AI工具入手，或从需求端倒推，第一个月赚到1000块比学100个工具更重要。",
+    "metadata": {
+        "generated_at": "2026-02-02T12:00:00+08:00",
+        "word_count": 450,
+        "paragraph_count": 4
+    }
+}

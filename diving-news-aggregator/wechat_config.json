@@ -1,0 +1,33 @@
+{
+  "enterprise_wechat": {
+    "enabled": false,
+    "webhook_url": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=YOUR_WEBHOOK_KEY",
+    "mentioned_list": [
+      "@all"
+    ],
+    "notes": [
+      "在企业微信群中添加机器人获取webhook_url",
+      "mentioned_list可以指定@成员，@all表示@所有人"
+    ]
+  },
+  "personal_wechat": {
+    "enabled": false,
+    "server酱_key": "YOUR_SERVER酱_KEY",
+    "notes": [
+      "访问 https://sct.ftqq.com/ 注册Server酱",
+      "获取SendKey并填入此处"
+    ]
+  },
+  "wechat_public": {
+    "enabled": false,
+    "app_id": "YOUR_APP_ID",
+    "app_secret": "YOUR_APP_SECRET",
+    "template_id": "YOUR_TEMPLATE_ID",
+    "openid": "USER_OPENID",
+    "notes": [
+      "需要微信公众号开发者权限",
+      "配置模板消息和用户openid",
+      "此功能需要额外开发实现"
+    ]
+  }
+}

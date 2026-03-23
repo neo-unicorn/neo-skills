@@ -1,0 +1,29 @@
+{
+    "chapter_num": 1,
+    "chapter_title": "章节标题",
+    "main_theme": "主旨",
+    "paragraphs": [
+        {
+            "paragraph_num": 1,
+            "content": "段落正文内容...",
+            "viral_hooks": [
+                "爆点关键词1",
+                "爆点短语2"
+            ],
+            "golden_sentence": "金句（如果没有则为空字符串）",
+            "mini_score": {
+                "attraction": 8,
+                "resonance": 7,
+                "info_density": 8,
+                "storytelling": 6,
+                "call_to_action": 5
+            }
+        }
+    ],
+    "chapter_summary": "本章小结（1-2 句话总结本章核心内容）",
+    "metadata": {
+        "generated_at": "生成时间",
+        "word_count": 1200,
+        "paragraph_count": 4
+    }
+}

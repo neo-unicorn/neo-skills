@@ -1,0 +1,164 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Neo Skill Data Protocol",
+    "description": "JSON Schema for Neo Skill data exchange",
+    "definitions": {
+        "baseFields": {
+            "type": "object",
+            "required": [
+                "version",
+                "skill",
+                "timestamp"
+            ],
+            "properties": {
+                "version": {
+                    "type": "string",
+                    "pattern": "^\\d+\\.\\d+$",
+                    "description": "Protocol version"
+                },
+                "skill": {
+                    "type": "string",
+                    "description": "Skill name that generated this file"
+                },
+                "timestamp": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "ISO 8601 timestamp"
+                }
+            }
+        },
+        "4dAnalysis": {
+            "type": "object",
+            "required": [
+                "philosophy",
+                "psychology",
+                "communication",
+                "sociology"
+            ],
+            "properties": {
+                "philosophy": {
+                    "type": "object",
+                    "properties": {
+                        "core_tension": {
+                            "type": "string"
+                        },
+                        "insight": {
+                            "type": "string"
+                        },
+                        "theories": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                },
+                "psychology": {
+                    "type": "object",
+                    "properties": {
+                        "emotions": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "cognitive_biases": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "emotion_arc": {
+                            "type": "string"
+                        },
+                        "needs_level": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "communication": {
+                    "type": "object",
+                    "properties": {
+                        "framework": {
+                            "type": "string"
+                        },
+                        "attention_strategy": {
+                            "type": "string"
+                        },
+                        "social_currency": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        },
+                        "narrative_type": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "sociology": {
+                    "type": "object",
+                    "properties": {
+                        "identity_contrast": {
+                            "type": "string"
+                        },
+                        "social_comparison": {
+                            "type": "string"
+                        },
+                        "sharing_motivation": {
+                            "type": "string"
+                        },
+                        "cultural_context": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "scores": {
+            "type": "object",
+            "properties": {
+                "attraction": {
+                    "$ref": "#/definitions/scoreItem"
+                },
+                "resonance": {
+                    "$ref": "#/definitions/scoreItem"
+                },
+                "info_density": {
+                    "$ref": "#/definitions/scoreItem"
+                },
+                "storytelling": {
+                    "$ref": "#/definitions/scoreItem"
+                },
+                "cta": {
+                    "$ref": "#/definitions/scoreItem"
+                },
+                "ai_taste": {
+                    "$ref": "#/definitions/scoreItem"
+                }
+            }
+        },
+        "scoreItem": {
+            "type": "object",
+            "required": [
+                "score"
+            ],
+            "properties": {
+                "score": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                },
+                "comment": {
+                    "type": "string"
+                },
+                "suggestions": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    }
+}

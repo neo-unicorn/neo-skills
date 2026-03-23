@@ -1,0 +1,27 @@
+{
+    "title": "文章总标题",
+    "topic": "内容方向/主题",
+    "target_platform": "目标平台（如 x.com + 微信公众号）",
+    "total_chapters": 7,
+    "logic_structure": "总分总/递进/问题-方法-案例（说明采用的逻辑结构）",
+    "chapters": [
+        {
+            "chapter_num": 1,
+            "chapter_title": "章节标题",
+            "main_theme": "主旨描述",
+            "recommended_hooks": [
+                "爆点1",
+                "爆点2",
+                "爆点3"
+            ],
+            "recommended_golden_sentences": [
+                "金句1"
+            ],
+            "section_type": "开篇/理论/案例/故事/方法/总结/避雷"
+        }
+    ],
+    "metadata": {
+        "generated_at": "生成时间",
+        "version": "1.0.0"
+    }
+}
